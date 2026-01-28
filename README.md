@@ -36,4 +36,4 @@ Here are some ideas to get you started:
 
 - 📫 How to reach me: **GitHub**: jolson-allianceai
 
-<a href="Joe Olson - 2025"><img src="./images/me.jpg" align="left" height="48" width="48" ></a>
+<a href="Joe Olson - 2025"><img src="./images/me.jpg" align="left" height="248" width="248" ></a>
