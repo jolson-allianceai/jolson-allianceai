@@ -32,6 +32,9 @@ Here are some ideas to get you started:
     - [Red Hat AI Training Hub](https://github.com/Red-Hat-AI-Innovation-Team/training_hub)
     - [Red Hat AI SDG Hub](https://github.com/Red-Hat-AI-Innovation-Team/sdg_hub)
 
+- 🌱 I’m currently learning:
+    - [The SAP Retail Data Model](https://github.com/SAP-samples/datasphere-content/blob/main/README.md) and how open source agents can be built and deployed around it.
+
 - ⚡ Fun fact: Long time resident of the northwest suburbs of Chicago.
 
 - 📫 How to reach me: **GitHub**: jolson-allianceai
