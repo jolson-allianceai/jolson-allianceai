@@ -36,4 +36,4 @@ Here are some ideas to get you started:
 
 - 📫 How to reach me: **GitHub**: jolson-allianceai
 
-![Alt text](./images/me.jpg "Joe Olson - 2025")
+![Alt text](./images/me.png "Joe Olson - 2025")
